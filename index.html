@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>كنزي كلين سيرفيس | شركة تنظيف منازل وفلل وجلي رخام وتنظيف بعد التشطيب</title>
+  <title>كنزي كلين سيرفيس | خدمات نظافة شاملة واحترافية للمنازل والفلل والشركات</title>
   <meta name="description" content="شركة كنزي كلين سيرفيس لخدمات تنظيف المنازل والشقق والفلل والقصور والشركات، التنظيف العميق، التنظيف بعد التشطيب، التنظيف اليومي، جلي وتلميع الرخام وتنظيف المفروشات. اتصل أو واتساب: 01289205174.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://kenzyclean.github.io/Kenzy-clean-services-/">
@@ -13,8 +13,8 @@
   <meta property="og:locale" content="ar_EG">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="كنزي كلين سيرفيس">
-  <meta property="og:title" content="كنزي كلين سيرفيس | خدمات تنظيف متكاملة للمنازل والقصور والشركات">
-  <meta property="og:description" content="تنظيف منازل وفلل وقصور وشركات، تنظيف عميق وبعد التشطيب، جلي وتلميع رخام وتنظيف مفروشات وسجاد. احجز الآن عبر 01289205174.">
+  <meta property="og:title" content="كنزي كلين سيرفيس | خدمات نظافة شاملة واحترافية">
+  <meta property="og:description" content="نقدم لكم أفضل خدمات التنظيف للمنازل والفلل والقصور والمكاتب والشركات بأعلى جودة وأفضل الأسعار. اتصل أو واتساب: 01289205174.">
   <meta property="og:url" content="https://kenzyclean.github.io/Kenzy-clean-services-/">
   <meta property="og:image" content="https://kenzyclean.github.io/Kenzy-clean-services-/images/tanzefmnazel.WEBP">
 
@@ -23,9 +23,6 @@
   <meta name="twitter:title" content="كنزي كلين سيرفيس | خدمات التنظيف الاحترافي">
   <meta name="twitter:description" content="تنظيف منازل، فلل، قصور، شركات، تنظيف عميق، بعد التشطيب، وجلي رخام. اتصال وواتساب: 01289205174.">
   <meta name="twitter:image" content="https://kenzyclean.github.io/Kenzy-clean-services-/images/tanzefmnazel.WEBP">
-
-  <!-- Preload LCP Image -->
-  <link rel="preload" as="image" href="images/tanzefmnazel.WEBP" type="image/webp" fetchpriority="high">
 
   <!-- Structured Data: WebSite + HomeAndConstructionBusiness + 10 Service Entities -->
   <script type="application/ld+json">
@@ -44,7 +41,7 @@
         "@type": "HomeAndConstructionBusiness",
         "@id": "https://kenzyclean.github.io/Kenzy-clean-services-/#business",
         "name": "شركة كنزي كلين سيرفيس",
-        "alternateName": "Kenzy Clean Service",
+        "alternateName": "Kenzy Clean",
         "url": "https://kenzyclean.github.io/Kenzy-clean-services-/",
         "telephone": "+201289205174",
         "priceRange": "$$",
@@ -214,20 +211,23 @@
 
   <style>
     :root {
+      --hero-bg-top: #EBF1F6;
       --bg: #F8FAFC;
       --surface: #FFFFFF;
-      --text-main: #0F172A;
+      --text-main: #0F172A;      /* 15.68:1 on #EBF1F6 */
       --text-body: #1E293B;
-      --text-muted: #475569;
+      --text-muted: #475569;     /* 6.66:1 on #EBF1F6 */
+      --brand-teal: #0F766E;     /* 4.81:1 on #EBF1F6, 5.23:1 on #F8FAFC */
       --border: #CBD5E1;
-      --brand-call: #0A3D62;
+      --border-strong: #475569;  /* 7.58:1 on #FFFFFF */
+      --brand-call: #0A3D62;     /* 11.31:1 with #FFFFFF */
       --brand-call-hover: #0B5394;
-      --brand-wa: #0D6E4E;
+      --brand-wa: #0D6E4E;       /* 6.25:1 with #FFFFFF */
       --brand-wa-hover: #136B38;
       --focus-ring: #0B5394;
       --accent-bg: #EFF6FF;
       --radius: 12px;
-      --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
     }
 
     *, *::before, *::after {
@@ -236,7 +236,6 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 84px;
       font-size: 16px;
     }
 
@@ -282,96 +281,108 @@
       margin-inline: auto;
     }
 
-    .site-header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .header-inner {
+    /* ===== Minimal Full-Screen Hero (Matches Reference Design) ===== */
+    .hero {
+      min-height: 100svh;
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-block: 12px;
-    }
-
-    .brand {
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: var(--brand-call);
-      text-decoration: none;
-      min-height: 44px;
-      display: inline-flex;
-      align-items: center;
-    }
-
-    .nav-list {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 16px;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .nav-list a {
-      color: var(--text-main);
-      text-decoration: none;
-      font-weight: 600;
-      padding-block: 8px;
-      padding-inline: 6px;
-      min-height: 44px;
-      min-width: 44px;
-      display: inline-flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-    }
-
-    .nav-list a:hover {
-      color: var(--brand-call-hover);
-      text-decoration: underline;
-    }
-
-    section[id] {
-      scroll-margin-top: 84px;
-    }
-
-    .hero {
-      padding-block: 44px 36px;
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
       text-align: center;
+      padding-block: 48px 80px;
+      padding-inline: 20px;
+      background: linear-gradient(180deg, var(--hero-bg-top) 0%, #FFFFFF 100%);
+      position: relative;
+    }
+
+    .brand-logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      margin-block-end: 14px;
+    }
+
+    .brand-logo svg {
+      width: 78px;
+      height: 64px;
+      display: block;
+    }
+
+    .brand-en {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-main);
+      letter-spacing: 0.2px;
     }
 
     .hero h1 {
-      margin-block: 0 14px;
-      margin-inline: auto;
-      max-width: 820px;
-      font-size: clamp(1.65rem, 3.6vw, 2.5rem);
-      line-height: 1.3;
+      margin-block: 0 10px;
+      font-size: clamp(2rem, 6vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.25;
       color: var(--text-main);
     }
 
-    .hero p {
-      margin-block: 0 24px;
-      margin-inline: auto;
-      max-width: 720px;
-      font-size: 1.05rem;
+    .hero-subtitle {
+      margin-block: 0 10px;
+      font-size: clamp(1rem, 3vw, 1.3rem);
+      font-weight: 700;
+      color: var(--brand-teal);
+      max-width: 680px;
+    }
+
+    .hero-desc {
+      margin-block: 0 26px;
+      font-size: clamp(0.92rem, 2.2vw, 1.05rem);
       color: var(--text-muted);
+      max-width: 580px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
       justify-content: center;
       gap: 12px;
+      margin-block-end: 18px;
     }
 
+    .hero-phone {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text-main);
+      text-decoration: none;
+      unicode-bidi: isolate;
+      direction: ltr;
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 6px;
+    }
+
+    .hero-phone:hover {
+      color: var(--brand-call);
+      text-decoration: underline;
+    }
+
+    .scroll-hint {
+      margin-block-start: 28px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--brand-call);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      padding-inline: 12px;
+    }
+
+    .scroll-hint:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== Buttons ===== */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -380,40 +391,99 @@
       min-height: 48px;
       min-width: 48px;
       padding-block: 10px;
-      padding-inline: 18px;
+      padding-inline: 22px;
       border-radius: 8px;
       font-size: 0.95rem;
       font-weight: 700;
       text-decoration: none;
-      color: #FFFFFF;
-      border: 1px solid transparent;
-      transition: background-color 0.15s ease;
+      border: 1.5px solid transparent;
+      transition: background-color 0.15s ease, color 0.15s ease;
     }
 
     .btn svg {
-      width: 20px;
-      height: 20px;
+      width: 19px;
+      height: 19px;
       flex-shrink: 0;
-    }
-
-    .btn-call {
-      background-color: var(--brand-call);
-    }
-
-    .btn-call:hover {
-      background-color: var(--brand-call-hover);
     }
 
     .btn-wa {
       background-color: var(--brand-wa);
+      color: #FFFFFF;
     }
 
     .btn-wa:hover {
       background-color: var(--brand-wa-hover);
     }
 
+    .btn-call {
+      background-color: var(--brand-call);
+      color: #FFFFFF;
+    }
+
+    .btn-call:hover {
+      background-color: var(--brand-call-hover);
+    }
+
+    .btn-call-outline {
+      background-color: #FFFFFF;
+      color: var(--text-main);
+      border-color: var(--border-strong);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    }
+
+    .btn-call-outline:hover {
+      background-color: #F1F5F9;
+      border-color: var(--brand-call);
+      color: var(--brand-call);
+    }
+
+    /* ===== Floating Circular Action Buttons (Bottom Corners) ===== */
+    .fab {
+      position: fixed;
+      bottom: 20px;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.22);
+      z-index: 200;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .fab:hover {
+      transform: translateY(-2px);
+    }
+
+    .fab svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .fab-wa {
+      left: 16px;
+      background-color: var(--brand-wa);
+    }
+
+    .fab-wa:hover {
+      background-color: var(--brand-wa-hover);
+    }
+
+    .fab-call {
+      right: 16px;
+      background-color: var(--brand-call);
+    }
+
+    .fab-call:hover {
+      background-color: var(--brand-call-hover);
+    }
+
+    /* ===== Content Sections ===== */
     .section {
-      padding-block: 44px;
+      padding-block: 48px;
     }
 
     #services {
@@ -438,7 +508,7 @@
 
     .site-footer {
       content-visibility: auto;
-      contain-intrinsic-size: auto 100px;
+      contain-intrinsic-size: auto 120px;
     }
 
     .section-title {
@@ -594,7 +664,7 @@
     .site-footer {
       background: var(--surface);
       border-top: 1px solid var(--border);
-      padding-block: 24px;
+      padding-block: 24px 92px; /* Space so floating buttons don't overlap text */
       text-align: center;
       color: var(--text-muted);
       font-size: 0.92rem;
@@ -618,38 +688,45 @@
   </style>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">انتقل إلى المحتوى الرئيسي</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top">كنزي كلين سيرفيس</a>
-      <nav aria-label="التنقل الرئيسي">
-        <ul class="nav-list">
-          <li><a href="#services">خدماتنا</a></li>
-          <li><a href="#why-us">لماذا نحن</a></li>
-          <li><a href="#faq">الأسئلة الشائعة</a></li>
-          <li><a href="#contact">اتصل بنا</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <a class="skip-link" href="#services">انتقل إلى الخدمات</a>
 
   <main id="main-content">
-    <section id="top" class="hero">
-      <div class="container">
-        <h1>شركة كنزي كلين سيرفيس لخدمات التنظيف الاحترافي للمنازل والقصور والشركات</h1>
-        <p>نوفر حلولاً متكاملة لتنظيف المنازل والشقق والفلل والقصور، التنظيف العميق، التنظيف بعد التشطيب، التنظيف اليومي للشركات، وجلي وتلميع الرخام وتنظيف المفروشات بأحدث المعدات ومواد التنظيف الآمنة.</p>
-        <div class="hero-actions">
-          <a class="btn btn-call" href="tel:+201289205174" aria-label="اتصال مباشر بشركة كنزي كلين سيرفيس على الرقم 01289205174">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
-            <span>اتصال: <span class="phone-num">01289205174</span></span>
-          </a>
-          <a class="btn btn-wa" href="https://wa.me/201289205174?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%83%D9%86%D8%B2%D9%8A%20%D9%83%D9%84%D9%8A%D9%86%20%D8%B3%D9%8A%D8%B1%D9%81%D9%8A%D8%B3%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%81" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب مع شركة كنزي كلين سيرفيس">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.39c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
-            <span>واتساب الآن</span>
-          </a>
-        </div>
+    <!-- Hero Section matching screenshot -->
+    <section id="top" class="hero" aria-label="كنزي كلين سيرفيس">
+      <div class="brand-logo" aria-hidden="true">
+        <svg viewBox="0 0 96 78" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 39L48 16L78 39" stroke="#0A3D62" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M29 36V56C29 58.2 30.8 60 33 60H63C65.2 60 67 58.2 67 56V36" stroke="#0A3D62" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="42" y="39" width="12" height="12" rx="1.5" fill="#0F766E"/>
+          <path d="M48 39V51M42 45H54" stroke="#FFFFFF" stroke-width="2"/>
+          <path d="M16 58C30 68 58 66 80 46" stroke="#0F766E" stroke-width="5.5" stroke-linecap="round"/>
+          <path d="M26 65C41 72 64 68 82 54" stroke="#0B5394" stroke-width="3.5" stroke-linecap="round" opacity="0.75"/>
+          <path d="M74 10L75.8 15.2L81 17L75.8 18.8L74 24L72.2 18.8L67 17L72.2 15.2L74 10Z" fill="#0D6E4E"/>
+        </svg>
+        <span class="brand-en">Kenzy Clean</span>
       </div>
+
+      <h1>كنزي كلين سيرفيس</h1>
+      <p class="hero-subtitle">خدمات نظافة شاملة واحترافية في مصر</p>
+      <p class="hero-desc">نقدم لكم أفضل خدمات التنظيف للمنازل والفلل والقصور والمكاتب والشركات بأعلى جودة وأفضل الأسعار</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-wa" href="https://wa.me/201289205174?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%83%D9%86%D8%B2%D9%8A%20%D9%83%D9%84%D9%8A%D9%86%20%D8%B3%D9%8A%D8%B1%D9%81%D9%8A%D8%B3%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%81" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب مع شركة كنزي كلين سيرفيس">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.39c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+          <span>تواصل عبر واتساب</span>
+        </a>
+        <a class="btn btn-call-outline" href="tel:+201289205174" aria-label="اتصال مباشر بشركة كنزي كلين سيرفيس على الرقم 01289205174">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
+          <span>اتصل الآن</span>
+        </a>
+      </div>
+
+      <a class="hero-phone" href="tel:+201289205174" aria-label="رقم الهاتف 01289205174">01289205174</a>
+
+      <a class="scroll-hint" href="#services">
+        <span>تصفح خدماتنا</span>
+        <span aria-hidden="true">↓</span>
+      </a>
     </section>
 
     <section id="services" class="section">
@@ -659,7 +736,7 @@
 
         <div class="services-grid">
           <article class="service-card">
-            <img src="images/tanzefmnazel.WEBP" width="800" height="533" alt="خدمة تنظيف المنازل من شركة كنزي كلين سيرفيس" loading="eager" fetchpriority="high" decoding="sync">
+            <img src="images/tanzefmnazel.WEBP" width="800" height="533" alt="خدمة تنظيف المنازل من شركة كنزي كلين سيرفيس" loading="lazy" decoding="async" data-img="tanzefmnazel">
             <div class="card-body">
               <h3>تنظيف المنازل</h3>
               <p>تنظيف وتعقيم شامل للمنازل يشمل الغرف والمطابخ والحمامات والأرضيات بمواد آمنة.</p>
@@ -677,7 +754,7 @@
           </article>
 
           <article class="service-card">
-            <img src="images/tanzefflal.WEBP" width="800" height="533" alt="خدمة تنظيف الفلل من الداخل والخارج" loading="lazy" decoding="async">
+            <img src="images/tanzefflal.WEBP" width="800" height="533" alt="خدمة تنظيف الفلل من الداخل والخارج" loading="lazy" decoding="async" data-img="tanzefflal">
             <div class="card-body">
               <h3>تنظيف الفلل</h3>
               <p>تنظيف متكامل للفلل بجميع طوابقها مع العناية بالواجهات الزجاجية والسلالم والحدائق.</p>
@@ -695,7 +772,7 @@
           </article>
 
           <article class="service-card">
-            <img src="images/galy.WEBP" width="800" height="533" alt="جلي وتلميع الرخام والجرانيت بالألماس" loading="lazy" decoding="async">
+            <img src="images/galy.WEBP" width="800" height="533" alt="جلي وتلميع الرخام والجرانيت بالألماس" loading="lazy" decoding="async" data-img="galy">
             <div class="card-body">
               <h3>جلي وتلميع الرخام</h3>
               <p>إزالة الخدوش والبقع وتسوية الفواصل وجلي وتلميع الرخام لاستعادة بريقه الطبيعي.</p>
@@ -713,7 +790,7 @@
           </article>
 
           <article class="service-card">
-            <img src="images/tanzefamek.WEBP" width="800" height="533" alt="خدمة التنظيف العميق للمطابخ والحمامات والزوايا" loading="lazy" decoding="async">
+            <img src="images/tanzefamek.WEBP" width="800" height="533" alt="خدمة التنظيف العميق للمطابخ والحمامات والزوايا" loading="lazy" decoding="async" data-img="tanzefamek">
             <div class="card-body">
               <h3>التنظيف العميق</h3>
               <p>معالجة الدهون الصعبة والرواسب المستعصية وتنظيف الأماكن الضيقة خلف الأثاث والأجهزة.</p>
@@ -731,7 +808,7 @@
           </article>
 
           <article class="service-card">
-            <img src="images/tanzefba3daltashteb.WEBP" width="800" height="533" alt="التنظيف بعد التشطيب وإزالة آثار الدهانات والإسمنت" loading="lazy" decoding="async">
+            <img src="images/tanzefba3daltashteb.WEBP" width="800" height="533" alt="التنظيف بعد التشطيب وإزالة آثار الدهانات والإسمنت" loading="lazy" decoding="async" data-img="tanzefba3daltashteb">
             <div class="card-body">
               <h3>التنظيف بعد التشطيب</h3>
               <p>إزالة بقايا الدهان والجبس والإسمنت وتلميع الزجاج والأرضيات لتسليم وحدتك جاهزة للسكن.</p>
@@ -749,7 +826,7 @@
           </article>
 
           <article class="service-card">
-            <img src="images/tanzefsho2a2.WEBP" width="800" height="533" alt="تنظيف الشقق السكنية المفروشة والفارغة" loading="lazy" decoding="async">
+            <img src="images/tanzefsho2a2.WEBP" width="800" height="533" alt="تنظيف الشقق السكنية المفروشة والفارغة" loading="lazy" decoding="async" data-img="tanzefsho2a2">
             <div class="card-body">
               <h3>تنظيف الشقق</h3>
               <p>خدمة منظمة وسريعة لتنظيف الشقق الجديدة أو المسكونة قبل الانتقال أو المناسبات.</p>
@@ -767,7 +844,7 @@
           </article>
 
           <article class="service-card">
-            <img src="images/felal.WEBP" width="800" height="533" alt="تنظيف القصور والفلل الفاخرة بفرق مدربة" loading="lazy" decoding="async">
+            <img src="images/felal.WEBP" width="800" height="533" alt="تنظيف القصور والفلل الفاخرة بفرق مدربة" loading="lazy" decoding="async" data-img="felal">
             <div class="card-body">
               <h3>تنظيف القصور والفلل الفاخرة</h3>
               <p>فرق متخصصة للعناية بالمساحات الكبرى والرخام الفاخر والنجف والديكورات الحساسة.</p>
@@ -785,7 +862,7 @@
           </article>
 
           <article class="service-card">
-            <img src="images/mfroshat.WEBP" width="800" height="533" alt="تنظيف المفروشات والأنتريهات والكنب بالبخار" loading="lazy" decoding="async">
+            <img src="images/mfroshat.WEBP" width="800" height="533" alt="تنظيف المفروشات والأنتريهات والكنب بالبخار" loading="lazy" decoding="async" data-img="mfroshat">
             <div class="card-body">
               <h3>تنظيف المفروشات والأنتريهات</h3>
               <p>غسيل وتعقيم الكنب والأنتريهات بالبخار لإزالة البقع والروائح مع الحفاظ على الألوان.</p>
@@ -803,7 +880,7 @@
           </article>
 
           <article class="service-card">
-            <img src="images/mktab.WEBP" width="800" height="533" alt="تنظيف الشركات والمكاتب وبرامج التنظيف اليومي" loading="lazy" decoding="async">
+            <img src="images/mktab.WEBP" width="800" height="533" alt="تنظيف الشركات والمكاتب وبرامج التنظيف اليومي" loading="lazy" decoding="async" data-img="mktab">
             <div class="card-body">
               <h3>تنظيف الشركات والمكاتب والتنظيف اليومي</h3>
               <p>عقود تنظيف يومي ودوري للمقرات الإدارية والمكاتب والشركات للحفاظ على بيئة عمل صحية.</p>
@@ -821,7 +898,7 @@
           </article>
 
           <article class="service-card">
-            <img src="images/mfroshat2.WEBP" width="800" height="533" alt="تنظيف السجاد والموكيت والمراتب والتعقيم بالبخار" loading="lazy" decoding="async">
+            <img src="images/mfroshat2.WEBP" width="800" height="533" alt="تنظيف السجاد والموكيت والمراتب والتعقيم بالبخار" loading="lazy" decoding="async" data-img="mfroshat2">
             <div class="card-body">
               <h3>تنظيف السجاد والموكيت والمراتب</h3>
               <p>إزالة الأتربة العميقة والبقع ومسببات الحساسية من السجاد والموكيت والمراتب في مكانها.</p>
@@ -911,5 +988,33 @@
       <p>جميع الحقوق محفوظة &copy; 2026 شركة كنزي كلين سيرفيس — هاتف وواتساب: <a href="tel:+201289205174" dir="ltr">01289205174</a></p>
     </div>
   </footer>
+
+  <!-- Floating circular buttons matching screenshot -->
+  <a class="fab fab-wa" href="https://wa.me/201289205174" target="_blank" rel="noopener noreferrer" aria-label="تواصل عائم عبر واتساب مع كنزي كلين سيرفيس">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.39c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+  </a>
+  <a class="fab fab-call" href="tel:+201289205174" aria-label="اتصال عائم بشركة كنزي كلين سيرفيس">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
+  </a>
+
+  <!-- Automatic case-sensitivity fallback for GitHub Pages images -->
+  <script>
+    (function () {
+      document.querySelectorAll('img[data-img]').forEach(function (img) {
+        var name = img.getAttribute('data-img');
+        var candidates = [
+          'images/' + name + '.webp',
+          'Images/' + name + '.WEBP',
+          'Images/' + name + '.webp'
+        ];
+        var idx = 0;
+        img.addEventListener('error', function () {
+          if (idx < candidates.length) {
+            img.src = candidates[idx++];
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
